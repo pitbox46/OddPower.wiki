@@ -1,12 +1,12 @@
 # Upcoming Features of Odd Power
 
-### Incinerator
+### Incinerator Generator
 * Creates power[1] by burning items that are given to it
 * Cannot burn upgrades
 
-### Thermoelectric Generator
-* Creates power[1] from the difference between tempuratures on opposite sides
-* Both pairs of opposite sides will genenerate power
+### Peltier Generator
+* Creates power[1] from the difference between temperatures on opposite sides
+* Both pairs of opposite sides will generate power
 * Blue ice and packed ice will melt into water over time
 
 ### Gravity Generator
@@ -19,8 +19,8 @@
 * Adding multiple electric path blocks to a floor generator will provide diminishing returns
 
 ### Methane Trap and Generator
-* Creates power[1] based on surrouding animals
-* Each animal gives a different amount of power. Cows provide the most power. 
+* Creates power[1] based on surrounding cows
+* Has a area of effect that is a 7x7x3 cube that exists below it
 
 ---
 [1] Configurable value
