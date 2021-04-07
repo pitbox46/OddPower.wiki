@@ -23,7 +23,7 @@
 * Creates power[1] based on how far the block has fallen
 * Is a falling block
 
-### Methane Trap and Generator
+### Methane Generator
 * Creates power[1] based on surrounding cows
 * Has a area of effect that is a 5x5x3 cube that exists below it
 
